@@ -6,8 +6,6 @@
 <a href="https://www.linkedin.com/in/manarjebali"><img src="https://img.shields.io/badge/LinkedIn-Manar%20Jebali-6a72c9?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 </p>
 
-<p align="center">☁️ <i>Pull up a chair, the kettle is on and the cat is asleep.</i> 🐈</p>
-
 ---
 
 ## 🧭 Character sheet
@@ -15,7 +13,6 @@
 | | |
 |---|---|
 | **Class** | Full-stack developer |
-| **Guild** | Software Engineering, ISIMM |
 | **Main quest** | Graduate in 2027 |
 
 ## 🔮 Focus
@@ -24,7 +21,6 @@ I design and build production-style applications across backend, frontend, and d
 
 ## 📜 Quest log
 
-<details><summary>🔋 <b>The Battery Keeper</b></summary><br>BatteryMonitoringSystem: ESP32 firmware and a Flutter app talking over BLE.</details>
 <details><summary>🏫 <b>The Fair Exam</b></summary><br>QiyasReady: an anti-cheating exam platform.</details>
 <details><summary>🌊 <b>The Crystal Stream</b></summary><br>A crypto data pipeline.</details>
 
